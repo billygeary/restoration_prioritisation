@@ -1,0 +1,3 @@
+feature list file = feature_list.txt
+retention link file = retention_link.txt
+hierarchic mask layer = hierarchic_mask.tif
